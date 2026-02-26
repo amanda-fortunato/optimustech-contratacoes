@@ -1,0 +1,247 @@
+:root {
+  --fonte: "Inter", sans-serif;
+
+  --branco: #ffffff;
+  --cinza: #667085;
+  --preto: #3a404e;
+  --vermelho: #8e2424;
+
+  --borda: #eaecf0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--fonte);
+  background: var(--branco);
+  color: var(--preto);
+}
+
+/* Layout */
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 80px;
+}
+
+/* Header */
+.header {
+  background: var(--branco);
+  border-bottom: 1px solid var(--borda);
+}
+
+/* Navbar */
+.navbar {
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.nav__logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.logo__img {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.logo__text {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--preto);
+}
+
+/* Menu */
+.navbar__menu {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.navbar__menu a {
+  text-decoration: none;
+  color: var(--cinza);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* Botões (direita) */
+.navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.btn {
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 10px 18px;
+  border-radius: 8px;
+}
+
+.btn--ghost {
+  color: var(--cinza);
+}
+
+.btn--primary {
+  background: var(--vermelho);
+  color: var(--branco);
+}
+
+.btn--primary:hover {
+  opacity: 0.9;
+}
+/* ===== HERO ===== */
+.hero {
+  padding-top: 96px;
+  padding-bottom: 96px;
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: #F2F4F7;
+  color: #8E2424;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.hero__title {
+  margin-top: 16px;
+  font-size: 48px;
+  font-weight: 600;
+  color: #101828;
+}
+
+.hero__subtitle {
+  margin: 20px auto 0;
+  max-width: 720px;
+  font-size: 20px;
+  color: #667085;
+}
+
+.hero__image {
+  margin-top: 64px;
+  width: 100%;
+  max-width: 1216px;
+  border-radius: 16px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+/* ===== SEÇÃO VAGAS ===== */
+.vagas {
+  padding: 96px 0;
+}
+
+.vagas__titulo {
+  font-size: 32px;
+  font-weight: 600;
+  color: #101828;
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+/* Cada área (Design, Desenvolvimento...) */
+.vagas__area {
+  max-width: 768px;      /* largura do bloco de vagas */
+  margin: 0 auto;        /* centraliza (0 em cima/baixo, auto nos lados) */
+}
+
+.vagas__area + .vagas__area {
+  margin-top: 64px;      /* espaço entre as áreas */
+}
+
+.vagas__area-titulo {
+  font-size: 20px;
+  font-weight: 500;
+  color: #101828;
+  margin-bottom: 24px;
+}
+
+/* Card de vaga */
+.vaga {
+  border: 1px solid #EAECF0;
+  border-radius: 16px;
+  padding: 24px;
+  background: #FFFFFF;
+}
+
+.vaga + .vaga {
+  margin-top: 24px;      /* espaço entre cards */
+}
+
+.titulo-vaga {
+  display: block;
+  font-size: 18px;
+  font-weight: 500;
+  color: #101828;
+}
+
+/* Linha “Full-time” e “Faixa salarial” */
+.informacoes {
+  margin-top: 12px;
+  display: flex;
+  gap: 24px;
+  font-size: 16px;
+  color: #667085;
+}
+/* ===== FOOTER ===== */
+
+.footer {
+  background: #F9FAFB;
+  padding: 96px 0;
+  text-align: center;
+}
+
+.footer__title {
+  font-size: 36px;
+  font-weight: 600;
+  color: #101828;
+}
+
+.footer__text {
+  margin-top: 16px;
+  font-size: 20px;
+  color: #667085;
+}
+
+.footer__form {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.footer__input {
+  width: 360px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: 1px solid #D0D5DD;
+  font-size: 16px;
+}
+
+.footer__input:focus {
+  outline: none;
+  border-color: #8E2424;
+}
+
+.footer__copy {
+  margin-top: 32px;
+  font-size: 14px;
+  color: #98A2B3;
+}
